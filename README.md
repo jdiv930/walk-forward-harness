@@ -9,7 +9,7 @@ live system won't have), **overfitting** (parameters memorise the past), and
 three — every strategy idea faces the same five checks, and ideas that fail
 don't ship.
 
-Companion write-up: [Your Backtest Is Lying to You](https://medium.com/@jdivsbusiness/your-backtest-is-lying-to-you-building-a-walk-forward-validation-harness-in-python-1f9fe211ace8).
+Companion write-up: [Your Backtest Is Lying to You](https://medium.com/@jdiv930/your-backtest-is-lying-to-you-building-a-walk-forward-validation-harness-in-python-1f9fe211ace8).
 
 ## What it runs
 
