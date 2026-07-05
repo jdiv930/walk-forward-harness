@@ -11,6 +11,8 @@ don't ship.
 
 Companion write-up: [Your Backtest Is Lying to You](https://medium.com/@jdiv930/your-backtest-is-lying-to-you-building-a-walk-forward-validation-harness-in-python-1f9fe211ace8).
 
+This project lives on [GitHub](https://github.com/jdiv930/walk-forward-harness) and is mirrored on [Codeberg](https://codeberg.org/jdiv930/walk-forward-harness).
+
 ## What it runs
 
 1. **No lookahead** — signals are computed on completed bars only (today's
