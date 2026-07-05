@@ -103,6 +103,10 @@ This is testing infrastructure. The example signal is a deliberately generic
 textbook setup included to demonstrate the harness — as the sample output
 shows, it has no edge. Nothing here is a recommendation to trade anything.
 
+## Featured on
+
+[<img src="https://quantocracy.com/wp-content/uploads/2015/10/quantocracy-badge-130.png" alt="Quantocracy" width="130">](https://quantocracy.com)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
